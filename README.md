@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Juan%20Pablo%20V%C3%A1squez&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42" alt="Juan Pablo Vásquez" width="100%" />
 
-### Estudiante de Ingeniería de Sistemas · Systems Engineering Student
+### Desarrollo de software e infraestructura TI · Software Development & IT Infrastructure
 
-**Software Development · Backend · IT Infrastructure**
+**Backend · Full Stack · Linux · Cloud**
 
 📍 Barranquilla, Colombia
 
@@ -21,9 +21,9 @@
 
 ### 👨‍💻 Sobre mí
 
-Soy estudiante de Ingeniería de Sistemas en Colombia. Me interesa construir aplicaciones que resuelvan problemas reales, desde la interfaz y la lógica de negocio hasta la persistencia de datos, la seguridad y el despliegue.
+Me enfoco en construir soluciones de software que resuelvan problemas reales, desde la interfaz y la lógica de negocio hasta la persistencia de datos, la seguridad y el despliegue.
 
-Actualmente busco **prácticas profesionales y oportunidades junior** en desarrollo de software, backend, soporte TI, infraestructura, redes y ciberseguridad.
+Actualmente busco **oportunidades profesionales** en desarrollo de software, backend, soporte TI, infraestructura, redes y ciberseguridad.
 
 ### 🚀 Portafolio de proyectos
 
@@ -106,9 +106,9 @@ Prototipo de interfaz web comunitaria desarrollado con Next.js y TypeScript.
 
 ### 👨‍💻 About me
 
-I'm a Systems Engineering student in Colombia interested in building software that solves real-world problems, from user interfaces and business logic to data persistence, security and deployment.
+I focus on building software solutions that solve real-world problems, from user interfaces and business logic to data persistence, security and deployment.
 
-I'm seeking **internships and junior opportunities** in software development, backend engineering, IT support, infrastructure, networking and cybersecurity.
+I'm seeking **professional opportunities** in software development, backend engineering, IT support, infrastructure, networking and cybersecurity.
 
 ### 🚀 Featured projects
 
