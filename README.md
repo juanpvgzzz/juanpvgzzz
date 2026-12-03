@@ -1,102 +1,143 @@
-# Juan Pablo Vásquez García
+<div align="center">
 
-**Systems Engineering Student | Software Development & IT Infrastructure**  
-**Estudiante de Ingeniería de Sistemas | Desarrollo de software e infraestructura TI**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Juan%20Pablo%20V%C3%A1squez&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42" alt="Juan Pablo Vásquez" width="100%" />
 
-Barranquilla, Colombia · Open to work / Disponible para trabajar
+### Estudiante de Ingeniería de Sistemas · Systems Engineering Student
 
-[English](#english) · [Español](#español)
+**Software Development · Backend · IT Infrastructure**
 
----
+📍 Barranquilla, Colombia
 
-## English
+![Disponible para trabajar](https://img.shields.io/badge/Disponible%20para%20trabajar-16803D?style=for-the-badge)
+![Open to work](https://img.shields.io/badge/Open%20to%20work-16803D?style=for-the-badge)
 
-### About me
+[Español](#español) · [English](#english) · [Repositorios / Repositories](https://github.com/juanpvgzzz?tab=repositories)
 
-I'm a Systems Engineering student focused on practical software solutions, backend systems, relational databases and web applications. I'm also developing my skills in Linux, networking, infrastructure and cybersecurity.
-
-I'm looking for internships and junior roles where I can contribute, learn and grow professionally.
-
-### Featured projects
-
-**[ÁMELA — Handmade with Love](https://github.com/juanpvgzzz/Angelacrishtmas) | Flagship project**
-
-Dynamic catalog for handmade products, with a public storefront and an administrative panel. Built with Astro, TypeScript and Supabase. Features include product and image management, authentication, row-level security (RLS), WhatsApp quotation links, database migrations, and domain, SQL and end-to-end tests using PGlite and Playwright.
-
-| Project | Description |
-| --- | --- |
-| [Eco-Connect](https://github.com/juanpvgzzz/Eco-Connect) | Community recycling collection management platform with frontend, backend, database and Docker-based deployment configuration. |
-| [TiendApp](https://github.com/juanpvgzzz/TiendApp) | Retail account management web application using Svelte and Supabase, with migrations and tests. |
-| [BarrioConectaPrototype](https://github.com/juanpvgzzz/BarrioConectaPrototype) | Community-oriented web interface prototype built with Next.js and TypeScript. |
-
-### Technical toolkit
-
-| Area | Technologies and interests |
-| --- | --- |
-| Programming | Python, Java, JavaScript, TypeScript |
-| Frontend | Astro, React, Next.js, Svelte |
-| Backend & databases | FastAPI, REST APIs, PostgreSQL, Supabase |
-| Infrastructure | Linux, Docker, Git, GitHub |
-| Testing | Playwright, PGlite |
-| Currently learning | Spring Boot, CI/CD, networking, cybersecurity |
-
-### Engineering interests
-
-- Backend architecture and API design
-- Relational databases and data integrity
-- Secure software development and automated testing
-- Linux, containers and IT operations
-- Accessible and responsive web applications
-
-### Opportunities
-
-Open to internships and entry-level roles in software engineering, backend development, IT support, infrastructure and cybersecurity, including remote opportunities from Colombia.
-
-[Explore my repositories](https://github.com/juanpvgzzz?tab=repositories)
+</div>
 
 ---
 
 ## Español
 
-### Sobre mí
+### 👨‍💻 Sobre mí
 
-Soy estudiante de Ingeniería de Sistemas, enfocado en soluciones de software prácticas, sistemas backend, bases de datos relacionales y aplicaciones web. También estoy desarrollando mis conocimientos en Linux, redes, infraestructura y ciberseguridad.
+Soy estudiante de Ingeniería de Sistemas en Colombia. Me interesa construir aplicaciones que resuelvan problemas reales, desde la interfaz y la lógica de negocio hasta la persistencia de datos, la seguridad y el despliegue.
 
-Busco prácticas profesionales y posiciones junior donde pueda aportar, aprender y crecer profesionalmente.
+Actualmente busco **prácticas profesionales y oportunidades junior** en desarrollo de software, backend, soporte TI, infraestructura, redes y ciberseguridad.
 
-### Proyectos destacados
+### 🚀 Portafolio de proyectos
 
-**[ÁMELA — Handmade with Love](https://github.com/juanpvgzzz/Angelacrishtmas) | Proyecto principal**
+<table>
+<tr><td colspan="2">
 
-Catálogo dinámico de productos artesanales, con una tienda pública y un panel de administración. Desarrollado con Astro, TypeScript y Supabase. Incluye gestión de productos e imágenes, autenticación, seguridad a nivel de fila (RLS), enlaces de cotización por WhatsApp, migraciones de base de datos y pruebas de dominio, SQL y de extremo a extremo con PGlite y Playwright.
+#### ⭐ [ÁMELA — Handmade with Love](https://github.com/juanpvgzzz/Angelacrishtmas)
 
-| Proyecto | Descripción |
-| --- | --- |
-| [Eco-Connect](https://github.com/juanpvgzzz/Eco-Connect) | Plataforma comunitaria de gestión de recolección de reciclaje con frontend, backend, base de datos y configuración de despliegue con Docker. |
-| [TiendApp](https://github.com/juanpvgzzz/TiendApp) | Aplicación web de gestión de cuentas comerciales con Svelte y Supabase, migraciones y pruebas. |
-| [BarrioConectaPrototype](https://github.com/juanpvgzzz/BarrioConectaPrototype) | Prototipo de interfaz web comunitaria desarrollado con Next.js y TypeScript. |
+**Proyecto principal · Catálogo comercial y administración**
 
-### Tecnologías y herramientas
+Plataforma de productos artesanales con catálogo dinámico, gestión administrativa de productos e imágenes, autenticación, cotizaciones por WhatsApp y seguridad a nivel de fila (RLS).
 
-| Área | Tecnologías e intereses |
-| --- | --- |
-| Programación | Python, Java, JavaScript, TypeScript |
-| Frontend | Astro, React, Next.js, Svelte |
-| Backend y bases de datos | FastAPI, APIs REST, PostgreSQL, Supabase |
-| Infraestructura | Linux, Docker, Git, GitHub |
-| Pruebas | Playwright, PGlite |
-| En aprendizaje | Spring Boot, CI/CD, redes, ciberseguridad |
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-18794E?style=flat-square&logo=supabase&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-276E37?style=flat-square)
 
-### Intereses de ingeniería
+**Aspectos técnicos:** migraciones SQL, pruebas de dominio, pruebas SQL con PGlite y pruebas de extremo a extremo con Playwright.
 
-- Arquitectura backend y diseño de APIs
-- Bases de datos relacionales e integridad de datos
-- Desarrollo seguro y pruebas automatizadas
-- Linux, contenedores y operaciones TI
-- Aplicaciones web accesibles y adaptables
+[Explorar código y documentación →](https://github.com/juanpvgzzz/Angelacrishtmas)
 
-### Oportunidades
+</td></tr>
+<tr><td width="50%" valign="top">
 
-Disponible para prácticas profesionales y posiciones junior en ingeniería de software, desarrollo backend, soporte TI, infraestructura y ciberseguridad, incluyendo oportunidades remotas desde Colombia.
+#### 🌱 [Eco-Connect](https://github.com/juanpvgzzz/Eco-Connect)
 
-[Explorar mis repositorios](https://github.com/juanpvgzzz?tab=repositories)
+Plataforma comunitaria de gestión de recolección de reciclaje.
+
+React · FastAPI · PostgreSQL · Docker
+
+[Ver proyecto →](https://github.com/juanpvgzzz/Eco-Connect)
+
+</td><td width="50%" valign="top">
+
+#### 🛒 [TiendApp](https://github.com/juanpvgzzz/TiendApp)
+
+Aplicación web de gestión de cuentas comerciales, con migraciones y pruebas.
+
+Svelte · Supabase · PostgreSQL
+
+[Ver proyecto →](https://github.com/juanpvgzzz/TiendApp)
+
+</td></tr>
+<tr><td colspan="2">
+
+#### 🏘️ [BarrioConecta](https://github.com/juanpvgzzz/BarrioConectaPrototype)
+
+Prototipo de interfaz web comunitaria desarrollado con Next.js y TypeScript.
+
+[Ver proyecto →](https://github.com/juanpvgzzz/BarrioConectaPrototype)
+
+</td></tr>
+</table>
+
+### 🧰 Tecnologías y herramientas / Tech stack
+
+**Lenguajes / Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" alt="Python, Java, JavaScript, TypeScript" />
+
+**Desarrollo web / Web development**
+
+<img src="https://skillicons.dev/icons?i=astro,react,nextjs,svelte,fastapi&theme=dark" alt="Astro, React, Next.js, Svelte, FastAPI" />
+
+**Datos e infraestructura / Data & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,linux,docker,git,github&theme=dark" alt="PostgreSQL, Supabase, Linux, Docker, Git, GitHub" />
+
+**Pruebas / Testing:** Playwright · PGlite
+
+### 🎯 Enfoque profesional
+
+- Arquitectura backend, APIs REST y bases de datos relacionales.
+- Desarrollo seguro, pruebas automatizadas y aplicaciones accesibles.
+- En aprendizaje: Spring Boot, CI/CD, redes y ciberseguridad.
+
+---
+
+## English
+
+### 👨‍💻 About me
+
+I'm a Systems Engineering student in Colombia interested in building software that solves real-world problems, from user interfaces and business logic to data persistence, security and deployment.
+
+I'm seeking **internships and junior opportunities** in software development, backend engineering, IT support, infrastructure, networking and cybersecurity.
+
+### 🚀 Featured projects
+
+| Project | Description |
+| :--- | :--- |
+| ⭐ **[ÁMELA — Handmade with Love](https://github.com/juanpvgzzz/Angelacrishtmas)** | Flagship project: dynamic handmade-product catalog with an admin panel, product and image management, authentication, WhatsApp quotation links, RLS, SQL migrations, domain tests, PGlite SQL tests and Playwright end-to-end tests. Astro · TypeScript · Supabase. |
+| [Eco-Connect](https://github.com/juanpvgzzz/Eco-Connect) | Community recycling collection management platform. React · FastAPI · PostgreSQL · Docker. |
+| [TiendApp](https://github.com/juanpvgzzz/TiendApp) | Retail account management web application with migrations and tests. Svelte · Supabase · PostgreSQL. |
+| [BarrioConecta](https://github.com/juanpvgzzz/BarrioConectaPrototype) | Community-oriented web interface prototype. Next.js · TypeScript. |
+
+### 🎯 Professional focus
+
+- Backend architecture, REST APIs and relational databases.
+- Secure development, automated testing and accessible applications.
+- Currently learning: Spring Boot, CI/CD, networking and cybersecurity.
+
+See the bilingual [tech stack](#-tecnologías-y-herramientas--tech-stack) above.
+
+---
+
+<div align="center">
+
+### 🤝 Conectemos / Let's connect
+
+Disponible para oportunidades presenciales y remotas desde Colombia.  
+Open to on-site and remote opportunities from Colombia.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explorar%20%2F%20Explore-181717?style=for-the-badge&logo=github)](https://github.com/juanpvgzzz?tab=repositories)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=90&section=footer" alt="" width="100%" />
+
+</div>
